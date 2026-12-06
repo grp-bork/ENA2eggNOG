@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/grp-bork/ENA2eggNOG,3,1
+/grp-bork/ENA2eggNOG/tree/master/modules/local,3,1
+/grp-bork/ENA2eggNOG/tree/master/modules,2,1
+/grp-bork/ENA2eggNOG/tree/master/modules/local/eggnogmapper/downloaddb,2,1
+/grp-bork/ENA2eggNOG/tree/master/modules/local/fetchngs,2,1
+/grp-bork/ENA2eggNOG/blob/master/CITATIONS.md,1,1
+/grp-bork/ENA2eggNOG/blob/master/README.md,1,1
+/grp-bork/ENA2eggNOG/blob/master/modules/local/eggnogmapper/downloaddb/environment.yml,1,1
+/grp-bork/ENA2eggNOG/blob/master/modules/local/eggnogmapper/downloaddb/main.nf,1,1
+/grp-bork/ENA2eggNOG/blob/master/modules/nf-core/eggnogmapper/main.nf,1,1
